@@ -8,16 +8,19 @@
 
 <br>
 
-<a href="https://orcid.org/0000-0003-0872-1710">
-  <img src="https://img.shields.io/badge/ORCID-A6CE39?style=flat-square&logo=orcid&logoColor=white" alt="ORCID"/>
+<a href="https://orcid.org/0000-0003-0872-1710" target="_blank" rel="noopener noreferrer">
+  <img src="https://cdn.simpleicons.org/orcid/A6CE39"
+       alt="ORCID" width="32" height="32"/>
 </a>
-&nbsp;
-<a href="https://scholar.google.com/citations?user=l3JMvNIAAAAJ&hl=en">
-  <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://scholar.google.com/citations?user=l3JMvNIAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
+  <img src="https://cdn.simpleicons.org/googlescholar/4285F4"
+       alt="Google Scholar" width="32" height="32"/>
 </a>
-&nbsp;
-<a href="https://www.linkedin.com/in/mengistu-dagnaw">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+&nbsp;&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mengistu-dagnaw" target="_blank" rel="noopener noreferrer">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2"
+       alt="LinkedIn" width="32" height="32"/>
 </a>
 
 </div>
