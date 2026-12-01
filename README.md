@@ -8,25 +8,15 @@
 
 <br>
 
-<a href="https://orcid.org/0000-0003-0872-1710">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg"
-       alt="ORCID" width="32" height="32"/>
-</a>
+<a href="https://orcid.org/0000-0003-0872-1710"><img src="https://upload.wikimedia.org/wikipedia/commons/0/06/ORCID_iD.svg" alt="ORCID" width="32" height="32"/></a>
 &nbsp;&nbsp;&nbsp;
-
-<a href="https://scholar.google.com/citations?user=l3JMvNIAAAAJ&hl=en">
-  <img src="https://cdn.simpleicons.org/googlescholar/4285F4"
-       alt="Google Scholar" width="32" height="32"/>
-</a>
+<a href="https://scholar.google.com/citations?user=l3JMvNIAAAAJ&hl=en"><img src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="Google Scholar" width="32" height="32"/></a>
 &nbsp;&nbsp;&nbsp;
-
-<a href="https://www.linkedin.com/in/mengistu-dagnaw">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linkedin/linkedin-original.svg"
-       alt="LinkedIn" width="32" height="32"/>
-</a>
+<a href="https://www.linkedin.com/in/mengistu-dagnaw"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@master/icons/linkedin/linkedin-original.svg" alt="LinkedIn" width="32" height="32"/></a>
 
 </div>
----
+
+<br>
 
 ### 🔬 Research Interests
 
