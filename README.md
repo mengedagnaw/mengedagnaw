@@ -2,7 +2,7 @@
 
 # Hi, I'm Mengistu 👋
 
-###  Materials Scientist
+### Materials Scientist
 
 **Additive Manufacturing · Physical Metallurgy · Mechanical Behaviour · Corrosion Science**
 
@@ -16,7 +16,7 @@
   <img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=flat-square&logo=googlescholar&logoColor=white" alt="Google Scholar"/>
 </a>
 &nbsp;
-<a href="https://www.linkedin.com/in/mengistu-dagnaw-21a472145/">
+<a href="https://www.linkedin.com/in/mengistu-dagnaw">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
@@ -37,15 +37,18 @@
 <div align="center">
 
 <a href="https://www.python.org/">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg"
+       alt="Python" width="45"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://www.mathworks.com/products/matlab.html">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg" alt="MATLAB" width="45"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matlab/matlab-original.svg"
+       alt="MATLAB" width="45"/>
 </a>
 &nbsp;&nbsp;
 <a href="https://mooseframework.inl.gov/">
-  <img src="https://mooseframework.inl.gov/media/moose_logo.png" alt="MOOSE Framework" height="45"/>
+  <img src="https://mooseframework.inl.gov/media/moose_logo.png"
+       alt="MOOSE Framework" height="35"/>
 </a>
 
 <br>
@@ -56,7 +59,7 @@
 
 <br>
 
-**Computational interests:** Scientific data analysis · Finite-element modelling · J2 elastoplasticity · Phase-field modelling · Numerical verification and validation
+**Computational interests:** Scientific data analysis · Finite-element modelling · J2 elastoplasticity · Phase-field modelling · Numerical verification and model validation
 
 ### 🧭 Research Philosophy
 
