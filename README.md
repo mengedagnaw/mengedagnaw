@@ -4,7 +4,7 @@
 
 ### Materials Scientist
 
-**Additive Manufacturing · Physical Metallurgy · Mechanical Behaviour · Corrosion Science**
+**Additive Manufacturing · Physical Metallurgy · Mechanical Behaviour · Corrosion Science** 
 
 <br>
 
